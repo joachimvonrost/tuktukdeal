@@ -8,7 +8,7 @@
       "name": "Sri Lanka",
       "currency": "LKR",
       "perUSD": 333,
-      "wheelStep": 50,
+      "wheelStep": 100,
       "places": [
         {
           "id": "sri-lanka",
