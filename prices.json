@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 1,
-  "updated": "2026-12-26",
+  "version": 2,
+  "updated": "2026-12-27",
   "countries": [
     {
       "code": "LK",
@@ -23,6 +23,11 @@
             "maxLat": 9.9,
             "minLon": 79.5,
             "maxLon": 81.95
+          },
+          "night": {
+            "percent": 15,
+            "start": "22:00",
+            "end": "05:00"
           }
         }
       ]
@@ -44,7 +49,12 @@
           "fixedPrice": false,
           "lat": 28.61,
           "lon": 77.21,
-          "radiusKm": 100
+          "radiusKm": 100,
+          "night": {
+            "percent": 25,
+            "start": "23:00",
+            "end": "05:00"
+          }
         },
         {
           "id": "mumbai",
@@ -56,7 +66,12 @@
           "fixedPrice": false,
           "lat": 19.08,
           "lon": 72.88,
-          "radiusKm": 100
+          "radiusKm": 100,
+          "night": {
+            "percent": 25,
+            "start": "00:00",
+            "end": "05:00"
+          }
         },
         {
           "id": "bengaluru",
@@ -68,7 +83,12 @@
           "fixedPrice": false,
           "lat": 12.97,
           "lon": 77.59,
-          "radiusKm": 100
+          "radiusKm": 100,
+          "night": {
+            "percent": 50,
+            "start": "22:00",
+            "end": "05:00"
+          }
         },
         {
           "id": "chennai",
@@ -80,7 +100,12 @@
           "fixedPrice": false,
           "lat": 13.08,
           "lon": 80.27,
-          "radiusKm": 100
+          "radiusKm": 100,
+          "night": {
+            "percent": 50,
+            "start": "22:00",
+            "end": "05:00"
+          }
         }
       ]
     },
@@ -101,7 +126,12 @@
           "fixedPrice": false,
           "lat": 13.76,
           "lon": 100.5,
-          "radiusKm": 100
+          "radiusKm": 100,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         },
         {
           "id": "chiang-mai",
@@ -113,7 +143,12 @@
           "fixedPrice": false,
           "lat": 18.79,
           "lon": 98.99,
-          "radiusKm": 100
+          "radiusKm": 100,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         },
         {
           "id": "phuket",
@@ -125,7 +160,12 @@
           "fixedPrice": false,
           "lat": 7.88,
           "lon": 98.39,
-          "radiusKm": 100
+          "radiusKm": 100,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         },
         {
           "id": "pattaya",
@@ -137,7 +177,12 @@
           "fixedPrice": false,
           "lat": 12.93,
           "lon": 100.88,
-          "radiusKm": 100
+          "radiusKm": 100,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         },
         {
           "id": "krabi",
@@ -149,7 +194,12 @@
           "fixedPrice": false,
           "lat": 8.09,
           "lon": 98.91,
-          "radiusKm": 100
+          "radiusKm": 100,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         },
         {
           "id": "koh-samui",
@@ -161,7 +211,12 @@
           "fixedPrice": false,
           "lat": 9.51,
           "lon": 100.01,
-          "radiusKm": 100
+          "radiusKm": 100,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         }
       ]
     },
@@ -182,7 +237,12 @@
           "fixedPrice": false,
           "lat": 11.56,
           "lon": 104.92,
-          "radiusKm": 60
+          "radiusKm": 60,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         },
         {
           "id": "siem-reap",
@@ -194,7 +254,12 @@
           "fixedPrice": false,
           "lat": 13.36,
           "lon": 103.86,
-          "radiusKm": 60
+          "radiusKm": 60,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         }
       ]
     },
@@ -215,7 +280,12 @@
           "fixedPrice": false,
           "lat": 17.97,
           "lon": 102.63,
-          "radiusKm": 12
+          "radiusKm": 12,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         },
         {
           "id": "luang-prabang",
@@ -227,7 +297,12 @@
           "fixedPrice": false,
           "lat": 19.89,
           "lon": 102.13,
-          "radiusKm": 60
+          "radiusKm": 60,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         }
       ]
     },
@@ -248,7 +323,12 @@
           "fixedPrice": false,
           "lat": 30.04,
           "lon": 31.24,
-          "radiusKm": 60
+          "radiusKm": 60,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         },
         {
           "id": "luxor",
@@ -260,7 +340,12 @@
           "fixedPrice": false,
           "lat": 25.69,
           "lon": 32.64,
-          "radiusKm": 60
+          "radiusKm": 60,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         }
       ]
     },
@@ -281,7 +366,12 @@
           "fixedPrice": false,
           "lat": -4.05,
           "lon": 39.67,
-          "radiusKm": 60
+          "radiusKm": 60,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         },
         {
           "id": "diani",
@@ -293,7 +383,12 @@
           "fixedPrice": false,
           "lat": -4.28,
           "lon": 39.59,
-          "radiusKm": 60
+          "radiusKm": 60,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         }
       ]
     },
@@ -314,7 +409,12 @@
           "fixedPrice": true,
           "lat": 14.69,
           "lon": -91.27,
-          "radiusKm": 15
+          "radiusKm": 15,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         },
         {
           "id": "panajachel",
@@ -326,7 +426,12 @@
           "fixedPrice": true,
           "lat": 14.74,
           "lon": -91.16,
-          "radiusKm": 15
+          "radiusKm": 15,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         },
         {
           "id": "flores",
@@ -338,7 +443,12 @@
           "fixedPrice": true,
           "lat": 16.93,
           "lon": -89.89,
-          "radiusKm": 60
+          "radiusKm": 60,
+          "night": {
+            "percent": 25,
+            "start": "22:00",
+            "end": "05:00"
+          }
         }
       ]
     }
