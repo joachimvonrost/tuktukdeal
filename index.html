@@ -6,19 +6,22 @@
 <title>Privacy policy for Tuk Tuk Deal</title>
 <meta name="description" content="How the iPhone app Tuk Tuk Deal handles your information.">
 <style>
-:root { color-scheme: light dark; --bg: #fffaf0; --text: #2b1d1a; --accent: #7a1f2b; }
-@media (prefers-color-scheme: dark) { :root { --bg: #1c1413; --text: #f3e9e2; --accent: #f5b544; } }
-body { margin: 0; background: var(--bg); color: var(--text); font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
-h1 { font-size: 2rem; line-height: 1.2; color: var(--accent); }
-h2 { font-size: 1.3rem; line-height: 1.3; margin-top: 2.25rem; color: var(--accent); }
+:root { color-scheme: light; --card: #fff4e6; --text: #2b1218; --line: #eb7202; }
+html { background: #ec2505; }
+body { margin: 0; color: var(--text); font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(#f02400, #eb7202 38%, #e29731 62%, #dcbb75); }
+main { max-width: 42rem; box-sizing: border-box; margin: 0 auto; padding: 4.5rem 1rem 2rem; }
+main > div { padding: 1.5rem 1.25rem 2rem; border-radius: 1.5rem; background: var(--card); }
+h1 { font-size: 2rem; line-height: 1.2; margin-top: 0; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin-top: 2.25rem; }
 ul { padding-left: 1.25rem; }
 li { margin: .5rem 0; }
-a { color: var(--accent); }
+a { color: inherit; text-decoration-color: var(--line); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 </style>
 </head>
 <body>
 <main>
+<div>
 <h1>Privacy policy for Tuk Tuk Deal</h1>
 <p>Tuk Tuk Deal is an iPhone app that works out tuk-tuk prices in Sri Lanka, India, Thailand, Cambodia, Laos, Egypt, Kenya and Guatemala. You don’t need an account. We don’t receive the trips or prices you enter, and the app has no ads and no tracking.</p>
 <p>The app is provided by IT’S A WRAP AB, Sweden (“we”). For privacy questions, write to <a href="mailto:info@yoo.se">info@yoo.se</a>.</p>
@@ -79,6 +82,7 @@ a { color: var(--accent); }
 
 <h2>Changes to this policy</h2>
 <p>If the app starts to handle information in a new way, we will update this page and the date at the top.</p>
+</div>
 </main>
 </body>
 </html>
